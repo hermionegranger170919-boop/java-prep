@@ -5,7 +5,7 @@ public class CountSpecialCharacter {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter the word: ");
         String word = scanner.nextLine();
-        if (!word.isEmpty() && !word.isBlank()) {
+        if (!word.isBlank()) {
             int counter = 0;
             for (int i = 0; i < word.length(); i++) {
                 char specialCharacter = word.charAt(i);

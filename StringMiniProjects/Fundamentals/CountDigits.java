@@ -6,7 +6,7 @@ public class CountDigits {
         System.out.println("Enter the data to count digits: ");
         String word = scanner.nextLine();
         int counter = 0;
-        if (!word.isEmpty() && !word.isBlank()) {
+        if (!word.isBlank()) {
             for (int i = 0; i < word.length(); i++) {
                  char digit = word.charAt(i);
                 if (Character.isDigit(digit)) {

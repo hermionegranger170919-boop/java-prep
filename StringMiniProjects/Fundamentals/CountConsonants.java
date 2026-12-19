@@ -5,7 +5,7 @@ public class CountConsonants {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter the word: ");
         String word = scanner.nextLine();
-        if (!word.isEmpty() && !word.isBlank()) {
+        if (!word.isBlank()) {
             String letter = word.toLowerCase();
             int counter = 0;
             for (int i = 0; i < word.length(); i++) {
@@ -32,9 +32,6 @@ public class CountConsonants {
                     case 'y':
                     case 'z':
                         counter++;
-                        break;
-                    default:
-                        break;
                 }
             }
 

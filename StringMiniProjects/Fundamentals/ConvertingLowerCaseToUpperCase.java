@@ -9,9 +9,13 @@ public class ConvertingLowerCaseToUpperCase {
         if (!word.isEmpty() && !word.isBlank()) {
             for (int i = 0; i < word.length(); i++) {
                 char ch = word.charAt(i);
-                int ascii = ch;
-                ch = (char)(ascii - 32);
+                if (ch >= 'a' && ch <= 'z') {
+                    int ascii = ch;
+                    ch = (char)(ascii - 32);
+                }
+
                 upperCaseWord = upperCaseWord + Character.toString(ch);
+
             }
 
             System.out.println("Word in UpperCase: " + upperCaseWord);

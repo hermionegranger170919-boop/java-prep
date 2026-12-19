@@ -4,8 +4,8 @@ public class CountingVowelsAndConsonants {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter the word: ");
-        String word = scanner.nextLine();
-        if (!word.isEmpty() && !word.isBlank()) {
+        String word = scanner.nextLine().toLowerCase();
+        if (!word.isBlank()) {
             int vowel = 0;
             int consonants = 0;
             for (int i = 0; i < word.length(); i++) {
@@ -13,7 +13,6 @@ public class CountingVowelsAndConsonants {
                 switch(ch) {
                     case 'a','e','i','o','u' -> vowel++;
                     case 'b','c','d','f','g','h','j','k','l','m','n','p','q','r','s','t','v','w','x','y','z' -> consonants++;
-                    default -> System.out.println("No vowels and consonants");
                 }
             }
 

@@ -5,7 +5,7 @@ public class UpperAndLowerCaseCounter {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter the word: ");
         String word = scanner.nextLine();
-        if (!word.isEmpty() && !word.isBlank()) {
+        if (!word.isBlank()) {
             int upperCounter = 0;
             int lowerCounter = 0;
             for (int i = 0; i < word.length(); i++) {
