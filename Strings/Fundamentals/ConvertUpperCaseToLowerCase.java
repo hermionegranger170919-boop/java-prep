@@ -4,25 +4,22 @@ class ConvertUpperCaseToLowerCase {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter the input: ");
-
         String input = scanner.nextLine();
         int ascii = 0;
-        String upperCase = "";
-
+        String lowerCase = "";
         if (!input.isBlank()) {
             for (int i = 0; i < input.length(); i++) {
-                char lowerCase = input.charAt(i);
-                
-                if (lowerCase >= 'a' && lowerCase <= 'z') {
-                    ascii = lowerCase;
-                    lowerCase = (char)(ascii - 32);
+                char lower = input.charAt(i);
+                if (lower >= 'A' && lower <= 'Z') {
+                    ascii = lower;
+                    lower = (char)(ascii + 32);
                 }
 
-                upperCase += lowerCase;
+                lowerCase += lower;
             }
         }
 
-        System.out.println("Uppercase output is: " + upperCase);
+        System.out.println("LowerCase output is: " +lowerCase);
         scanner.close();
     }
 }
